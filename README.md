@@ -1,27 +1,29 @@
-# CPNS Lab (Computational Psychiatry & Neuropharmacological Systems) · University of Exeter
+# A neuro-inspired computational framework for AGI: predictive coding, active inference and free energy minimisation
 
-Mechanistic modelling for mind, brain, and intelligent systems.
+Authors: Lioba C. S. Berndt, Alexander D. Shaw
 
-We study **predictive coding**, **neural dynamics**, and **active inference** in computational psychiatry and neuroscience combining experimental/clinical studies with computational modelling to understand psychiatric disorders and build intelligent agents.
+DOI: 10.3389/fnhum.2026.1917153
 
-- 🌐 Lab website: https://cpnslab.com
-- 📰 News / releases: https://cpnslab.com/news.html
-- 📬 Contact: A.D.Shaw@exeter.ac.uk
+Frontiers in Human Neuroscience
 
 ---
 
-## What’s in this GitHub
+Abstract:
 
-This GitHub hosts two kinds of things:
+This paper offers a conceptual synthesis of foundational principles from theoretical neuroscience (predictive coding, the Free Energy Principle (FEP), and variational inference) as a biologically grounded framework for artificial general intelligence (AGI). We adopt this predictive-coding and FEP perspective as our organising framework. It is one of several current accounts of neural computation, and not all available evidence is consistent with it.
 
-### 1) Tools/libraries (actively developed) - branch: tools
-Core modelling and inference toolkits used across projects.
+These approaches characterise the brain as a hierarchical inference system that continuously updates beliefs and selects actions to minimise uncertainty and surprise. In contrast to conventional AI systems, biological agents engage in active, generative inference within dynamic, uncertain environments. We argue that this inference-based architecture, and not behavioural outputs alone, plausibly underlies the adaptability, generalisation, and resilience of natural intelligence.
 
-- atcm: thalamo-cortical neural mass modelling tools for M/EEG (ATCM; MATLAB).
-- aLogLikeFit: model fitting + Bayesian/variational inference utilities (incl. group-level/PEB-style workflows; MATLAB).
-- VariationalLaplace: Julia toolbox for variational Bayesian inference (Variational Laplace) for nonlinear dynamical systems.
+We outline a neuro-inspired computational framework built on hierarchical generative models, scalable variational inference (i.e., Variational Laplace), and Active Inference. Finally, we contrast this approach with dominant deep learning paradigms and discuss its hypothetical implications for building interpretable, adaptive, and autonomous machine intelligence.
 
-### 2) Lab Paper branches
-For many papers/preprints, we create a dedicated branch: **paper/year-journal-keyword-identifier** containing the manuscript and code.
+---
+
+Citation:
+
+Berndt, L. C. S., & Shaw, A. D. (2026). A neuro-inspired computational framework for AGI: predictive coding, active inference and free energy minimisation. Frontiers in Human Neuroscience, 20, 1917153. https://doi.org/10.3389/fnhum.2026.1917153
+
+---
+
+*This research was funded in whole, or in part, by the Wellcome Trust (226709/Z/22/Z). For the purpose of Open Access, the author has applied a Creative Commons Attribution (CC BY) public copyright licence to any author accepted manuscript version arising from this submission.*
 
 ---
