@@ -1,27 +1,31 @@
-# CPNS Lab (Computational Psychiatry & Neuropharmacological Systems) · University of Exeter
+# Restoring Synaptic Balance in Schizophrenia: Insights From a Thalamo-Cortical Conductance-Based Model
 
-Mechanistic modelling for mind, brain, and intelligent systems.
+Authors: Lioba C. S. Berndt, Krish D. Singh, Alexander D. Shaw
 
-We study **predictive coding**, **neural dynamics**, and **active inference** in computational psychiatry and neuroscience combining experimental/clinical studies with computational modelling to understand psychiatric disorders and build intelligent agents.
+DOI: 10.1093/schbul/sbaf149
 
-- 🌐 Lab website: https://cpnslab.com
-- 📰 News / releases: https://cpnslab.com/news.html
-- 📬 Contact: A.D.Shaw@exeter.ac.uk
+Schizophrenia Bulletin
 
 ---
 
-## What’s in this GitHub
+Abstract:
 
-This GitHub hosts two kinds of things:
+**Background and Hypothesis:** The dysconnectivity hypothesis of schizophrenia suggests that atypical neural communication underlies the disorder's diverse symptoms. Building on this framework, we propose that specific synaptic disturbances within thalamo-cortical circuits contribute to an imbalance in excitation and inhibition, leading to alteration in oscillations. Our study investigates these alterations and explores whether synaptic restoration can remediate neural activity of schizophrenia and align it with healthy patterns.
 
-### 1) Tools/libraries (actively developed) - branch: tools
-Core modelling and inference toolkits used across projects.
+**Study Design:** We analyzed magnetoencephalography data from schizophrenia patients and healthy controls using dynamic causal modeling to identify synaptic differences in thalamo-cortical circuits. The analysis focused on N-methyl-D-aspartate (NMDA), alpha-amino-3-hydroxy-5-methyl-4-isoxazolepropionic acid (AMPA), gamma-aminobutyric acid type A (GABA-A), and gamma-aminobutyric acid type B (GABA-B) receptor-mediated connections. In silico synaptic restoration analysis simulated the effects of targeted adjustments to these receptor-mediated connections to assess whether altered neural activity in schizophrenia could be restored to match control patterns.
 
-- atcm: thalamo-cortical neural mass modelling tools for M/EEG (ATCM; MATLAB).
-- aLogLikeFit: model fitting + Bayesian/variational inference utilities (incl. group-level/PEB-style workflows; MATLAB).
-- VariationalLaplace: Julia toolbox for variational Bayesian inference (Variational Laplace) for nonlinear dynamical systems.
+**Study Results:** Schizophrenia patients showed statistically significant differences in increased NMDA receptor excitation in superficial pyramidal neurons and reduced GABA-B receptor inhibition between interneurons and pyramidal cells. Parameter recovery analysis revealed limitations for these specific parameters, suggesting that receptor-level interpretations should be made with caution. The in silico synaptic restoration analysis indicated that coordinated modifications across multiple synaptic pathways could potentially remediate neural activity to resemble healthy controls.
 
-### 2) Lab Paper branches
-For many papers/preprints, we create a dedicated branch: **paper/year-journal-keyword-identifier** containing the manuscript and code.
+**Conclusions:** This restoration approach suggests the complex nature of synaptic dysfunction in schizophrenia may involve coordinated changes across multiple synaptic parameters rather than isolated alterations. While our findings provide preliminary evidence extending the dysconnectivity theory of schizophrenia, the parameter recovery limitations suggest that specific receptor claims should be interpreted with caution.
+
+---
+
+Citation:
+
+Berndt, L. C. S., Singh, K. D., & Shaw, A. D. (2026). Restoring Synaptic Balance in Schizophrenia: Insights From a Thalamo-Cortical Conductance-Based Model. Schizophrenia Bulletin, 52(4), sbaf149. https://doi.org/10.1093/schbul/sbaf149
+
+---
+
+*This work was supported by CUBRIC and the Schools of Psychology and Medicine at Cardiff University and the School of Psychology at the University of Exeter. Data collection was funded by an MRC/EPSRC-funded UK MEG Partnership Grant (MR/K005464/1) to K.D.S. A.D.S. and L.C.S.B. are supported by a Wellcome grant (226709/Z/22/Z).*
 
 ---
